@@ -2,6 +2,7 @@ body{
     background-color: #86396E;
     color: white;
 }
+
 h1{
      font-family: "Bitcount Grid Double", system-ui;
   font-optical-sizing: auto;
@@ -12,5 +13,30 @@ h1{
     "CRSV" 0.5,
     "ELSH" 0,
     "ELXP" 0;
+    font-size: 50px;
+         
+    
+
 
 }
+h3{
+    font-size:30px;
+}
+@media (max-width:1000px) {
+    body{
+        padding:20px;
+    }
+
+
+    }
+
+img {
+    max-width: 100%;
+
+}
+
+p{
+    font-size: 25px;
+     line-height: 1.6;
+}
+           

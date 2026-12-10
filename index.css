@@ -2,12 +2,13 @@ body{
     background-color: #52366F;
     color:white;
 }
+
 .tag{
     background-color: #86396E;
     padding-left: 80px;
     width: 200px;
     border-radius: 40%;
-    margin-left:1500px;
+    margin-left:900px;
     position: relative;;
     margin-top: -50px;
 
@@ -23,12 +24,32 @@ h1{
     "CRSV" 0.5,
     "ELSH" 0,
     "ELXP" 0;
+    font-size: 50px;
 
 }
 a{
     color: white;
+    font-size: 30px;
 
 }
+img{
+    max-width: 100%;
+}
 
+@media (max-width:1000px){
+    body{
+        padding: 20px;
+        font-size: 30px;
+    }
+   
+    
+}
+p{
+    font-size: 30px;
+    line-height: 1.6;
 
+}
+h2{
+    font-size: 40px;
+}
 
