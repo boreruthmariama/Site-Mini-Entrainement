@@ -1,7 +1,6 @@
-HEAD
 body{
     background-color: #52366F;
-    color:white
+    color:white;
 }
 .tag{
     background-color: #86396E;
@@ -24,6 +23,10 @@ h1{
     "CRSV" 0.5,
     "ELSH" 0,
     "ELXP" 0;
+
+}
+a{
+    color: white;
 
 }
 
