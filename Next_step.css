@@ -1,1 +1,33 @@
+img{
+    max-width: 100%;
+}
+body{
+    background-color: #C23E73;
+    color: white;
+}
+h1{
+    font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 890;
+  font-style:normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+    font-size: 50px;
+}
+h3{
+    font-size:30px;
+}
 
+p{
+    font-size: 25px;
+     line-height: 1.6;
+}
+@media (max-width: 1000px) {
+    body{
+        padding: 0px;
+    }
+    
+}
