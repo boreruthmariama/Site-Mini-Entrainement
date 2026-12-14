@@ -1,0 +1,27 @@
+p{
+    font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 900px;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+    color: white;
+    font-size: 60px;
+    text-align: center;
+}
+img{
+    max-width: 100%;
+}
+body {
+    background-color: #52366F;
+}
+a{
+    color:white;
+    font-size: 40px;
+    display: none;
+}
+
+    
