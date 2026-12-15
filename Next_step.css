@@ -8,7 +8,7 @@ body{
 h1{
     font-family: "Bitcount Grid Double", system-ui;
   font-optical-sizing: auto;
-  font-weight: 890;
+  font-weight: 450;
   font-style:normal;
   font-variation-settings:
     "slnt" 0,
@@ -28,6 +28,12 @@ p{
 @media (max-width: 1000px) {
     body{
         padding: 0px;
+        margin:0px;
     }
+}
     
+button{
+    color:white;
+    background-color: #86396E;
+    border-color: #1D356D;
 }
