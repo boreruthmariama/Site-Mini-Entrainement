@@ -1,1 +1,31 @@
+[
+  {
+    "titre": "Chroniques d'une adolescente",
+    "tome": 1,
+    "statut": "disponible",
+    "lien": "tome1.jpeg",
+    "info": "livre"
+  },
+  {
+    "titre": "Chroniques d'une adolescente : La rencontre",
+    "tome": 4,
+    "statut": "à venir",
+    "lien": "tome2.jpeg",
+    "info": "livre"
+  },
+  {
+    "titre": "Chroniques d'une adolescente : Next step",
+    "tome": 2,
+    "statut": "à venir",
+    "lien": "tome3.jpeg",
+    "info": "livre"
+  },
+  {
+    "titre": "Chroniques d'une adolescente : Le but",
+    "tome": 3,
+    "statut": "à venir",
+    "lien": "tome4.jpeg",
+    "info": "livre"
+  }
+]
 
