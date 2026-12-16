@@ -28,10 +28,15 @@ body{
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
+    gap: 20px;
 }
-div{
-    max-width: 50%;
+.books div {
+    flex: 0 1 calc(50% - 10px)
 }
 a{
     color: white;
+}
+
+*{
+    box-sizing: border-box;
 }
