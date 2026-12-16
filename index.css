@@ -10,14 +10,15 @@ font-family: "Bitcount Grid Double", system-ui;
     "ELXP" 0;
     color: white;
     font-size: 30px;
+    margin-top: 0px;
 }
 img{
-    width: 90%;
+    width: 100%;
 }
 body {
     background-color: #52366F;
 }
-a{
+.lien{
     color:white;
     font-size: 40px;
     display: none;
@@ -25,10 +26,34 @@ a{
 @media (max-width: 1000px) {
     body{
         padding: 0px;
+        gap: 50px;
        
     }
 }
 
 *{
     box-sizing: border-box;
+}
+
+.info{
+    position: relative;
+    background-color: #86396E;
+    width: 30%;
+    display: flex;
+    flex-direction:column;
+    gap: 30px;
+    top: 320px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    
+
+}
+.info a{
+    color: white;
+}
+.afficher{
+    display: inline;
+}
+.btn{
+    display: flex;
 }
