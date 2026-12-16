@@ -1,5 +1,5 @@
 p{
-    font-family: "Bitcount Grid Double", system-ui;
+font-family: "Bitcount Grid Double", system-ui;
   font-optical-sizing: auto;
   font-weight: 450;
   font-style: normal;
@@ -9,11 +9,10 @@ p{
     "ELSH" 0,
     "ELXP" 0;
     color: white;
-    font-size: 60px;
-    text-align: center;
+    font-size: 30px;
 }
 img{
-    max-width: 100%;
+    width: 90%;
 }
 body {
     background-color: #52366F;
@@ -26,8 +25,10 @@ a{
 @media (max-width: 1000px) {
     body{
         padding: 0px;
-        margin:0px;
+       
     }
 }
 
-    
+*{
+    box-sizing: border-box;
+}
