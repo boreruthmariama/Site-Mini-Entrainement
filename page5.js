@@ -1,8 +1,8 @@
 const charger_livre= async() => {
-const response= await fetch("livre.json");
-const data= await response.json()
-const books=document.querySelector(".books")
-data.forEach(book => {
+  const response= await fetch("livre.json");
+  const data= await response.json()
+  const books=document.querySelector(".books")
+  data.forEach(book => {
   books.innerHTML+= `
    <div>
             <h1>${book.titre}</h1>

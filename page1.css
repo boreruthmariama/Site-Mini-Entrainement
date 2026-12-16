@@ -17,7 +17,7 @@ body{
 h1{
     font-family: "Bitcount Grid Double", system-ui;
   font-optical-sizing: auto;
-  font-weight: 890;
+  font-weight: 450;
   font-style:normal;
   font-variation-settings:
     "slnt" 0,
@@ -36,19 +36,19 @@ img{
     max-width: 100%;
 }
 
-@media (max-width:1000px){
+@media (max-width: 1000px) {
     body{
-        padding: 20px;
-        font-size: 30px;
+        padding: 0px;
+        margin:0px;
     }
-   
-    
 }
+    
+
 p{
-    font-size: 30px;
+    font-size: 25px;
     line-height: 1.6;
 
 }
-h2{
-    font-size: 40px;
+h3{
+    font-size: 30px;
 }
