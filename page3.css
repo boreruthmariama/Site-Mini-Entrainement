@@ -1,0 +1,44 @@
+img, p, h1,h3{
+    max-width: 100%;
+}
+body{
+    background-color: #52366F;
+    color: white;
+}
+h1{
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style:normal;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+    font-size: 30px;
+}
+h3{
+    font-size:30px;
+}
+
+@media (max-width: 1000px) {
+    body{
+        padding: 0px;
+        margin:0px;
+    }
+}
+    
+button{
+    color:white;
+    background-color: #86396E;
+    border-color: #1D356D;
+}
+
+a{
+    color: white;
+}
+
+p{
+    font-size: 18px;
+    line-height: 1.6;
+}
