@@ -1,0 +1,26 @@
+[
+  {
+    "titre": "Chapitre 1",
+    "fichier": "page1.html"
+   
+  },
+  {
+    "titre": "Chapitre 2",
+    "fichier": "page2.html"
+
+  },
+  {
+    "titre": "Chapitre 3",
+    "fichier": "page3.html"
+  },
+  {
+    "titre": "Game",
+    "fichier": "page4.js"
+  },
+  {
+    "titre": "Autres ouvrages",
+    "fichier": "page5.html"
+  
+  }
+]
+

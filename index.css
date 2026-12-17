@@ -1,5 +1,5 @@
 p{
-    font-family: "Bitcount Grid Double", system-ui;
+font-family: "Bitcount Grid Double", system-ui;
   font-optical-sizing: auto;
   font-weight: 450;
   font-style: normal;
@@ -9,25 +9,59 @@ p{
     "ELSH" 0,
     "ELXP" 0;
     color: white;
-    font-size: 60px;
-    text-align: center;
+    font-size: 30px;
+    margin-top: 0px;
 }
 img{
-    max-width: 100%;
+    width: 100%;
 }
 body {
     background-color: #52366F;
 }
-a{
+.lien{
     color:white;
     font-size: 40px;
     display: none;
 }
 @media (max-width: 1000px) {
     body{
-        padding: 0px;
-        margin:0px;
+        width: 100%;
+       
     }
 }
 
+
+
+.info{
+    position: relative;
+    width: 30%;
+    display: flex;
+    flex-direction:column;
+    gap: 30px;
+    top: 180px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: none;
     
+
+}
+.info a{
+    color: white;
+}
+
+
+.btn{
+    position: relative;
+    font-size: 20px;
+    color: black;
+}
+
+form{
+    position: relative;
+    left: 37px;
+    top: 217px;
+    display: none;
+}
+.afficher{
+    display: block;
+}
