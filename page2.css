@@ -1,6 +1,4 @@
-*{
-    box-sizing: border-box;
-}
+
 body{
     background-color: #52366F;
     color: white;
@@ -24,8 +22,7 @@ h3{
 }
 @media (max-width: 1000px) {
     body{
-        padding: 0px;
-        margin:0px;
+        max-width: 100%;
     }
 }
 

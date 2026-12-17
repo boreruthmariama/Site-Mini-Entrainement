@@ -20,8 +20,19 @@ image.addEventListener( 'click', () =>{
     }
 })
 
+
+
+const bouton=document.querySelector(".btn")
+const info=document.querySelector(".info")
+bouton.addEventListener("click", () => {
+    info.classList.toggle("afficher")
+    formulaire.classList.toggle("afficher")
+})    
+
+
+
+
 const recherche= async () =>{
-    const bouton=document.querySelector(".btn")
     const info=document.querySelector(".info")
     const taper =document.querySelector("input")
     const response= await fetch("info.json")
@@ -39,7 +50,7 @@ const recherche= async () =>{
     }        
             
     else {
-        const livreFilter= data.filter ((livre) => livre["titre"]===taper.value);
+        const livreFilter= data.filter ((livre) => livre["titre"].toLowerCase()===taper.value.toLowerCase());
         livreFilter.forEach ( livre => {
             info.innerHTML+=`
             <div>
@@ -59,5 +70,4 @@ const formulaire =document.querySelector("form")
 formulaire.addEventListener("submit", (e) =>{
     e.preventDefault()
     recherche()
-}
- )
+})
