@@ -37,7 +37,7 @@ E.addEventListener("click", () => {
     image.alt="niveau2";
     Q2.forEach(btn =>{
         btn.style.display="none";})
-    quest.textContent="Comment se t'elle dans cette ville ?"
+    quest.textContent="Comment se sent-elle dans cette ville ?"
     Q3.forEach( btn =>{
         btn.style.display="flex"})
 })

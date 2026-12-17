@@ -20,7 +20,7 @@ body{
 }
 @media (max-width:1000px){
     body{
-        padding: 20px;
+        width:100%;
         font-size: 30px;
     }
 }
@@ -30,13 +30,8 @@ body{
     flex-wrap: wrap;
     gap: 20px;
 }
-.books div {
-    flex: 0 1 calc(50% - 10px)
-}
+
 a{
     color: white;
 }
 
-*{
-    box-sizing: border-box;
-}
