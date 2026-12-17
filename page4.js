@@ -46,7 +46,7 @@ H.addEventListener("click", () => { alert("Ce n'est pas la bonne réponse !")})
 I.addEventListener("click", () => {
     image.src="niveau_final.jpeg";
     image.alt="niveau_final";
-    quest.textContent="Félicitation 🥇"
+    quest.textContent="Félicitation !"
     Q3.forEach( btn =>{
         btn.style.display="none"})
 })

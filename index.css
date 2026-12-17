@@ -12,7 +12,7 @@ font-family: "Bitcount Grid Double", system-ui;
     font-size: 30px;
     margin-top: 0px;
 }
-img{
+img,p,a{
     width: 100%;
 }
 body {
@@ -20,8 +20,11 @@ body {
 }
 .lien{
     color:white;
-    font-size: 40px;
+    font-size: 25px;
     display: none;
+    position: relative;
+   
+
 }
 @media (max-width: 1000px) {
     body{
@@ -52,8 +55,10 @@ body {
 
 .btn{
     position: relative;
-    font-size: 20px;
+    font-size: 15px;
     color: black;
+     border-color: #1D356D;
+    border-radius: 20%;
 }
 
 form{
@@ -64,4 +69,13 @@ form{
 }
 .afficher{
     display: block;
+}
+*{
+    box-sizing: border-box;
+}
+#btn{
+    border-color: #1D356D;
+    border-radius: 20%;
+    background-color: #86396E;
+    color: white;
 }

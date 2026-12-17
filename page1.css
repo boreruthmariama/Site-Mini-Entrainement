@@ -28,7 +28,8 @@ p, h1, h3 , h2 , img{
 
 @media (max-width: 1000px) {
     body{
-         max-width: 100%;
+        width: 100%;
+        padding: 15px;
     }
 }
 p{
@@ -42,4 +43,10 @@ h3{
 
 h2{
     font-size: 20px;
+}
+.btn{
+    border-color: #1D356D;
+    border-radius: 20%;
+    background-color: #86396E;
+    color: white;
 }

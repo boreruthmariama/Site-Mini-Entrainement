@@ -23,7 +23,7 @@
 
 }
 button{
-    font-size: 30px;
+    font-size: 20px;
 }
 @media (max-width: 1000px) {
     body{
@@ -70,5 +70,12 @@ body{
     color:white;
 }
 a{
+    color: white;
+}
+
+.btn{
+    border-color: #1D356D;
+    border-radius: 20%;
+    background-color: #86396E;
     color: white;
 }

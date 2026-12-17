@@ -27,11 +27,7 @@ h3{
     }
 }
     
-button{
-    color:white;
-    background-color: #86396E;
-    border-color: #1D356D;
-}
+
 
 a{
     color: white;
@@ -40,4 +36,10 @@ a{
 p{
     font-size: 18px;
     line-height: 1.6;
+}
+.btn{
+     border-color: #1D356D;
+    border-radius: 20%;
+    background-color: #86396E;
+    color: white;
 }

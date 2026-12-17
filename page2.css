@@ -15,19 +15,26 @@ h1{
     "ELSH" 0,
     "ELXP" 0;
     font-size:30px;
+
 }
 
 h3{
     font-size:30px;
+
 }
 @media (max-width: 1000px) {
     body{
-        max-width: 100%;
+        width: 100%;
+    
     }
 }
 
 img, h1, h3, p {
     max-width: 100%;
+    padding-left: 10px;
+    padding-right:10px;
+
+   
 
 }
 
@@ -38,4 +45,11 @@ a{
 p{
     font-size: 18px;
     line-height: 1.6;
+
 }        
+.btn{
+     border-color: #1D356D;
+    border-radius: 20%;
+    background-color: #86396E;
+    color: white;
+}

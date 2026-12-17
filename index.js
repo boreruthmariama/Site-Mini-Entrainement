@@ -12,7 +12,7 @@ image.addEventListener( 'click', () =>{
         image.src="image2.png"
         image.alt="Ria dit aurevoir";
         lien.style.display="inline";
-        para.textContent="✅"
+        para.textContent=""
     }
     else{
         image.src="image1.png"
